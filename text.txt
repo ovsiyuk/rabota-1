@@ -1,1 +1,1 @@
-print
+fun main(){println("x")}
